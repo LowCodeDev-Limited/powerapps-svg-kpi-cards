@@ -10,20 +10,26 @@ Created and maintained by [**LowCodeDev Limited**](https://github.com/LowCodeDev
 - SVG-based visuals that can be displayed in Power Apps Image controls.
 - Power Fx formulas ready to copy and paste.
 - Animated numbers, progress bars, gauges, and charts.
-- Vibrant gradients styling.
+- Vibrant gradient styling.
 - Customisable colours, values, labels, and animations.
+
+## 🖼️ Dashboard Preview
+
+Explore all seven KPI cards in a sample Power Apps dashboard.
+
+![Power Apps SVG KPI Cards Dashboard Preview](screenshots/Screenshot_22-12-2026_172616_make.powerapps.com.jpeg)
 
 ## 📊 Available KPI Cards
 
-| #  | KPI Card             | Visual Design            | File                         |
-| -- | -------------------- | ------------------------ | ---------------------------- |
-| 01 | Total Revenue        | Animated Bar Chart       | `01-total-revenue.fx`        |
-| 02 | Total Customers      | Animated Donut Chart     | `02-total-customers.fx`      |
-| 03 | Total Orders         | Animated Area Chart      | `03-total-orders.fx`         |
-| 04 | Conversion Rate      | Animated Gauge           | `04-conversion-rate.fx`      |
+| # | KPI Card | Visual Design | File |
+|---|---|---|---|
+| 01 | Total Revenue | Animated Bar Chart | `01-total-revenue.fx` |
+| 02 | Total Customers | Animated Donut Chart | `02-total-customers.fx` |
+| 03 | Total Orders | Animated Area Chart | `03-total-orders.fx` |
+| 04 | Conversion Rate | Animated Gauge | `04-conversion-rate.fx` |
 | 05 | Project Distribution | Animated Pie/Donut Chart | `05-project-distribution.fx` |
-| 06 | Pending Tasks        | Animated Progress Bar    | `06-pending-tasks.fx`        |
-| 07 | Monthly Growth       | Animated Column Chart    | `07-monthly-growth.fx`       |
+| 06 | Pending Tasks | Animated Progress Bar | `06-pending-tasks.fx` |
+| 07 | Monthly Growth | Animated Column Chart | `07-monthly-growth.fx` |
 
 ## 🚀 How to Use in Power Apps
 
